@@ -108,7 +108,7 @@
     const allPts = [];
     ip.points.forEach(p => ip.years.forEach(y => {
       const yy = p.years[String(y)];
-      if (yy) allPts.push([yy.lat, yy.lon]);
+      if (yy && yy.lat != null && yy.lon != null) allPts.push([yy.lat, yy.lon]);
     }));
     if (allPts.length) map.fitBounds(allPts, { padding: [40, 40] });
 
@@ -120,7 +120,7 @@
       let n = 0;
       ip.points.forEach(p => {
         const yy = p.years[String(year)];
-        if (!yy) return;
+        if (!yy || yy.lat == null || yy.lon == null) return; // titik tanpa koordinat di LHU: tidak dipetakan
         n++;
         const color = STCOLOR[yy.status_key] ?? "#64748b";
         const exceedN = yy.measurements.filter(m => m.exceed === true).length;
@@ -130,7 +130,7 @@
           <div style="min-width:210px;font-size:12px;line-height:1.5">
             <div style="font-weight:600;color:#0f172a">${p.name}</div>
             <div style="color:#64748b">${ip.type_label[p.type]} · ${yy.matrix}</div>
-            <div style="margin-top:4px;color:#475569">Tahun ${year} · ${ip.sampling_month[String(year)]}</div>
+            <div style="margin-top:4px;color:#475569">Tahun ${year} · ${yy.sampling_month ?? ip.sampling_month[String(year)]}</div>
             <div style="color:#475569">Baku mutu: ${yy.baku_mutu}</div>
             <div style="margin-top:6px;padding:5px 8px;border-radius:6px;background:${color}1a">
               <span style="font-weight:700;color:${color}">${yy.status}</span>

@@ -1,6 +1,6 @@
 {
   "note": "Angka minimum yang pernah tercapai per dataset. validate.py MENOLAK hasil rebuild yang lebih kecil dari ini. Perbarui hanya lewat --update-baseline, setelah yakin penurunannya memang disengaja.",
-  "updated_at": "2026-10-26",
+  "updated_at": "2026-11-28",
   "datasets": {
     "timbulan": {
       "counts": {
@@ -80,8 +80,8 @@
     },
     "water_quality_ip": {
       "counts": {
-        "points": 14,
-        "point_years": 30
+        "points": 21,
+        "point_years": 40
       },
       "totals": {},
       "keys": {

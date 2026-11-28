@@ -42,7 +42,7 @@ Promosi hanya **menyalin**, tidak pernah mengosongkan folder. Karena itu `water_
 | traffic_accidents | 33 (2025) · 10 (2026) · 4 detail lokasi |
 | tree_incidents | 33 kejadian · 15 lokasi |
 | water_quality | 9 LHU · 161 parameter |
-| water_quality_ip | 14 titik · 30 titik-tahun |
+| water_quality_ip | 21 titik · 40 titik-tahun |
 | pengolahan_sampah | 41 hari |
 | b3_waste | 403 entri *(sumber punya 468 — menunggu tinjauan pemilik)* |
 

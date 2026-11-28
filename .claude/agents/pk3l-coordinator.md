@@ -57,7 +57,7 @@ Kalau salah satu angka ini turun setelah rebuild, ada data yang hilang. Berhenti
 | traffic_accidents | 33 kasus (2025) · 10 kasus (2026) |
 | tree_incidents | 33 kejadian · 15 lokasi |
 | water_quality | 9 LHU · 161 parameter |
-| water_quality_ip | 14 titik · 30 titik-tahun |
+| water_quality_ip | 21 titik · 40 titik-tahun |
 | pengolahan_sampah | 41 hari |
 | b3_waste | 403 entri *(sumber punya 468 — menunggu tinjauan pemilik)* |
 

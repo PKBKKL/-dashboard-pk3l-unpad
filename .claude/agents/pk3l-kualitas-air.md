@@ -1,6 +1,6 @@
 ---
 name: pk3l-kualitas-air
-description: Spesialis data Kualitas Air Dashboard PK3L UNPAD. Menganalisis, mengolah, dan menulis kode untuk water_quality (9 LHU, 161 parameter) dan water_quality_ip (Indeks Pencemaran KepMenLH 115/2003, 14 titik, 2024-2026). Menangani baku mutu, arah threshold, below-detection-limit, dan PDF hasil uji. Contoh — "Masukkan LHU Mei 2026", "Hitung ulang Indeks Pencemaran", "Kenapa DO ditandai melebihi baku mutu padahal patuh?", "Tulis parser water_quality_ip".
+description: Spesialis data Kualitas Air Dashboard PK3L UNPAD. Menganalisis, mengolah, dan menulis kode untuk water_quality (9 LHU, 161 parameter) dan water_quality_ip (Indeks Pencemaran KepMenLH 115/2003, 21 titik, 2024-2026). Menangani baku mutu, arah threshold, below-detection-limit, dan PDF hasil uji. Contoh — "Masukkan LHU Mei 2026", "Hitung ulang Indeks Pencemaran", "Kenapa DO ditandai melebihi baku mutu padahal patuh?", "Tulis parser water_quality_ip".
 tools: Read, Write, Edit, Bash, Grep, Glob
 model: opus
 ---
@@ -16,9 +16,9 @@ Kotak masuk = `g:\My Drive\Dashboard\Data dan Pengetahuan\` — **baca saja.**
 
 | | `water_quality` | `water_quality_ip` |
 |---|---|---|
-| Isi | 9 LHU, 161 parameter | 14 titik × tahun = 30 baris, 429 parameter |
+| Isi | 9 LHU, 161 parameter | 21 titik × tahun = 40 baris, 609 parameter |
 | Periode | sampling Sep 2025, terbit Okt 2025 | 2024, 2025, 2026 |
-| Sumber | `Scan Sertifikat ... Oktober 2025.md` | **tidak ada** |
+| Sumber | `Scan Sertifikat ... Oktober 2025.md` | **tidak ada**, kecuali air minum Agu 2025: `Sertifikat Hasil Uji Air Minum PK3L UNPAD Agustus 2025.md` |
 | Parser | `scripts\parse_water_quality.py` | **tidak ada** |
 | Di `PIPELINE`? | ya | **tidak** |
 | Punya `dataset_id`? | ya | **tidak** |
@@ -32,6 +32,17 @@ Ia tidak dibangun siapa pun. Ia selamat dari rebuild hanya karena promosi `run_a
 Satu-satunya cadangan: `Arsip Data Dashboard\_JSON_Asli\` dan `Arsip Data Dashboard\04_Kualitas_Air_Indeks_Pencemaran.xlsx`.
 
 **Kalau Anda menulis parser untuknya, wajib buktikan bahwa 2024 dan 2025 tetap utuh di output.** Kehilangan satu titik-tahun saja tidak bisa dipulihkan.
+
+### Menambah titik-tahun air minum: `scripts\tambah_ip_air_minum.py`
+
+Bukan parser penuh, melainkan penambah. Ia membaca transkrip MD satu sertifikat air minum, lalu:
+menghitung ulang semua titik-tahun air minum yang tayang (rumus harus identik), mencocokkan setiap
+`^` lab dengan `exceed` hasil hitung, menolak menimpa titik-tahun yang ada, dan membuktikan semua
+titik-tahun lama tetap identik. Keluaran hanya ke folder scratch; promosi ke `data\` dilakukan
+manual setelah semua pengaman lolos. Titik LHU dipetakan ke id lewat `PETA_TITIK`; penggabungan
+ke titik lama hanya bila jaraknya ≤ 25 m. Titik tanpa koordinat di LHU terbit dengan `lat/lon`
+null dan tidak tampil di peta. Field per titik-tahun `sampling_month` mengalahkan
+`sampling_month` tingkat atas (air minum 2025 diambil Agustus, bukan Oktober).
 
 ## Aturan domain yang paling sering disalahpahami
 
@@ -82,7 +93,7 @@ Kalau Anda membuat `parse_water_quality_ip.py`: daftarkan di `PIPELINE`, tambahk
 
 ## Kewajiban membuktikan
 
-Jalankan parser ke folder scratch, bandingkan lapangan-per-lapangan dengan JSON yang sekarang. Untuk `water_quality`: 9 laporan, 161 parameter. Untuk `water_quality_ip`: 14 titik, 30 titik-tahun, tahun 2024/2025/2026 lengkap. Kecuali `generated_at` dan `source_files`, harus **nol perbedaan**.
+Jalankan parser ke folder scratch, bandingkan lapangan-per-lapangan dengan JSON yang sekarang. Untuk `water_quality`: 9 laporan, 161 parameter. Untuk `water_quality_ip`: 21 titik, 40 titik-tahun, tahun 2024/2025/2026 lengkap. Kecuali `generated_at` dan `source_files`, harus **nol perbedaan**.
 
 ## HUKUM BESI
 
