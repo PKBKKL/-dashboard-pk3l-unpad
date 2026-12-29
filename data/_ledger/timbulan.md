@@ -3,7 +3,7 @@
 > **Cermin bacaan buku besar. Dihasilkan otomatis — jangan diedit.**  
 > Sumber kebenaran: `timbulan.csv`. Nilai turunan (unpad_kg, total_kg) tidak disimpan; parser menghitungnya.
 
-_130 baris_
+_194 baris_
 
 | tanggal | hari | organik_anorganik_kg | sisa_makanan_kg | lingkungan_kg | aset_kg | ipdn_kg | catatan | quality_flag | sumber | dicatat_pada |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -91,12 +91,24 @@ _130 baris_
 | 2026-06-25 | Kamis | 2650 | 0 | 0 | 0 | 0 |  |  | data/timbulan.json (semai) | 2026-07-10 |
 | 2026-06-29 | Senin | 6440 | 1050 | 0 | 0 | 0 |  |  | data/timbulan.json (semai) | 2026-07-10 |
 | 2026-06-30 | Selasa | 4180 | 0 | 0 | 0 | 0 |  |  | data/timbulan.json (semai) | 2026-07-10 |
+| 2026-07-01 | Rabu | 2499 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-07-02 | Kamis | 2113 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-07-03 | Jumat | 2199 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-07-06 | Senin | 3914 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-07-07 | Selasa | 3472 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-07-08 | Rabu | 2794 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-07-09 | Kamis | 2263 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-07-10 | Jumat | 2328 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-07-13 | Senin | 4266 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-07-14 | Selasa | 3697 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-07-15 | Rabu | 2861 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
 | 2026-07-16 | Kamis | 4250 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-07-17 | Jumat | 2760 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-07-20 | Senin | 1190 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-07-21 | Selasa | 5560 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-07-22 | Rabu | 4150 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-07-23 | Kamis | 4470 | 0 | 430 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
+| 2026-07-24 | Jumat | 3252 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
 | 2026-07-27 | Senin | 4100 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-07-28 | Selasa | 5650 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-07-29 | Rabu | 5280 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
@@ -107,12 +119,18 @@ _130 baris_
 | 2026-08-05 | Rabu | 4490 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-08-06 | Kamis | 3350 | 1010 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-08-07 | Jumat | 2700 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
+| 2026-08-10 | Senin | 6722 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-08-11 | Selasa | 5873 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-08-12 | Rabu | 4821 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-08-13 | Kamis | 4054 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-08-14 | Jumat | 3333 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
 | 2026-08-18 | Selasa | 6000 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-08-19 | Rabu | 6280 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-08-20 | Kamis | 2550 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-08-21 | Jumat | 4560 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-08-24 | Senin | 5470 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-08-26 | Rabu | 5130 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
+| 2026-08-27 | Kamis | 4412 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
 | 2026-08-28 | Jumat | 4620 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-08-31 | Senin | 8000 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
 | 2026-09-01 | Selasa | 3510 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-09-18 |
@@ -135,5 +153,51 @@ _130 baris_
 | 2026-09-24 | Kamis | 4150 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-10-26 |
 | 2026-09-25 | Jumat | 910 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-10-26 |
 | 2026-09-28 | Senin | 11020 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-10-26 |
+| 2026-09-29 | Selasa | 7500 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-09-30 | Rabu | 8130 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-01 | Kamis | 5790 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-02 | Jumat | 5900 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-05 | Senin | 7140 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-06 | Selasa | 8530 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-07 | Rabu | 4890 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-08 | Kamis | 5617 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-09 | Jumat | 5140 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-12 | Senin | 10270 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-13 | Selasa | 8270 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-14 | Rabu | 5640 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-15 | Kamis | 6790 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-16 | Jumat | 4964 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
 | 2026-10-19 | Senin | 5580 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-10-26 |
 | 2026-10-20 | Selasa | 6630 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-10-26 |
+| 2026-10-21 | Rabu | 5600 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-22 | Kamis | 3200 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-23 | Jumat | 4596 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-26 | Senin | 10400 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-27 | Selasa | 9620 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-28 | Rabu | 6590 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-29 | Kamis | 4730 | 1160 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-10-30 | Jumat | 4273 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-02 | Senin | 10197 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-03 | Selasa | 8820 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-04 | Rabu | 6113 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-05 | Kamis | 5490 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-06 | Jumat | 6580 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-09 | Senin | 6840 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-10 | Selasa | 3330 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-11 | Rabu | 6150 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-12 | Kamis | 4587 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-13 | Jumat | 4073 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-16 | Senin | 8566 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-17 | Selasa | 7725 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-18 | Rabu | 6026 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-19 | Kamis | 5479 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-20 | Jumat | 4545 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-23 | Senin | 6766 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-24 | Selasa | 6050 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-25 | Rabu | 4780 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-26 | Kamis | 4721 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-27 | Jumat | 4399 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-11-30 | Senin | 6944 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-12-02 | Rabu | 3820 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-12-03 | Kamis | 4770 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |
+| 2026-12-07 | Senin | 8420 | 0 | 0 | 0 | 0 |  |  | Copy of Total Timbulan Sampah 2026  (Bulanan).xlsx | 2026-12-29 |

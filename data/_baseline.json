@@ -1,13 +1,13 @@
 {
   "note": "Angka minimum yang pernah tercapai per dataset. validate.py MENOLAK hasil rebuild yang lebih kecil dari ini. Perbarui hanya lewat --update-baseline, setelah yakin penurunannya memang disengaja.",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-29",
   "datasets": {
     "timbulan": {
       "counts": {
-        "daily_entries": 130
+        "daily_entries": 194
       },
       "totals": {
-        "total_kg": 726988.0
+        "total_kg": 1081792.0
       },
       "keys": {
         "months_with_data": [
@@ -20,7 +20,9 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11",
+          "2026-12"
         ]
       }
     },

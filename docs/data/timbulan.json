@@ -1,13 +1,13 @@
 {
   "dataset_id": "timbulan",
   "version": "1.4",
-  "generated_at": "2026-10-26",
+  "generated_at": "2026-12-29",
   "source_files": [
     "_ledger/timbulan.csv"
   ],
   "period": {
     "start": "2026-01-26",
-    "end": "2026-10-20"
+    "end": "2026-12-07"
   },
   "data_quality_flags": [
     {
@@ -202,103 +202,103 @@
     {
       "month": "2026-07",
       "label": "Juli 2026",
-      "total_kg": 45810.0,
-      "organik_anorganik_kg": 44500.0,
+      "total_kg": 81468.0,
+      "organik_anorganik_kg": 80158.0,
       "sisa_makanan_kg": 0.0,
       "lingkungan_kg": 1310.0,
       "aset_kg": 0.0,
-      "avg_kg_per_calendar_day": 1477.74,
-      "days_active": 11,
+      "avg_kg_per_calendar_day": 2628.0,
+      "days_active": 23,
       "days_in_month": 31,
-      "avg_kg_per_active_day": 4164.55,
+      "avg_kg_per_active_day": 3542.09,
       "category_breakdown_available": true,
-      "unpad_kg": 45810.0,
+      "unpad_kg": 81468.0,
       "ipdn_kg": 0.0,
       "ipdn_active_days": 0
     },
     {
       "month": "2026-08",
       "label": "Agustus 2026",
-      "total_kg": 64210.0,
-      "organik_anorganik_kg": 63200.0,
+      "total_kg": 93425.0,
+      "organik_anorganik_kg": 92415.0,
       "sisa_makanan_kg": 1010.0,
       "lingkungan_kg": 0.0,
       "aset_kg": 0.0,
-      "avg_kg_per_calendar_day": 2071.29,
-      "days_active": 13,
+      "avg_kg_per_calendar_day": 3013.71,
+      "days_active": 19,
       "days_in_month": 31,
-      "avg_kg_per_active_day": 4939.23,
+      "avg_kg_per_active_day": 4917.11,
       "category_breakdown_available": true,
-      "unpad_kg": 64210.0,
+      "unpad_kg": 93425.0,
       "ipdn_kg": 0.0,
       "ipdn_active_days": 0
     },
     {
       "month": "2026-09",
       "label": "September 2026",
-      "total_kg": 105940.0,
-      "organik_anorganik_kg": 105940.0,
+      "total_kg": 121570.0,
+      "organik_anorganik_kg": 121570.0,
       "sisa_makanan_kg": 0.0,
       "lingkungan_kg": 0.0,
       "aset_kg": 0.0,
-      "avg_kg_per_calendar_day": 3531.33,
-      "days_active": 20,
+      "avg_kg_per_calendar_day": 4052.33,
+      "days_active": 22,
       "days_in_month": 30,
-      "avg_kg_per_active_day": 5297.0,
+      "avg_kg_per_active_day": 5525.91,
       "category_breakdown_available": true,
-      "unpad_kg": 105940.0,
+      "unpad_kg": 121570.0,
       "ipdn_kg": 0.0,
       "ipdn_active_days": 0
     },
     {
       "month": "2026-10",
       "label": "Oktober 2026",
-      "total_kg": 12210.0,
-      "organik_anorganik_kg": 12210.0,
-      "sisa_makanan_kg": 0.0,
+      "total_kg": 141320.0,
+      "organik_anorganik_kg": 140160.0,
+      "sisa_makanan_kg": 1160.0,
       "lingkungan_kg": 0.0,
       "aset_kg": 0.0,
-      "avg_kg_per_calendar_day": 393.87,
-      "days_active": 2,
+      "avg_kg_per_calendar_day": 4558.71,
+      "days_active": 22,
       "days_in_month": 31,
-      "avg_kg_per_active_day": 6105.0,
+      "avg_kg_per_active_day": 6423.64,
       "category_breakdown_available": true,
-      "unpad_kg": 12210.0,
+      "unpad_kg": 141320.0,
       "ipdn_kg": 0.0,
       "ipdn_active_days": 0
     },
     {
       "month": "2026-11",
       "label": "November 2026",
-      "total_kg": null,
-      "organik_anorganik_kg": 0,
-      "sisa_makanan_kg": 0,
-      "lingkungan_kg": 0,
-      "aset_kg": 0,
-      "avg_kg_per_calendar_day": null,
-      "days_active": 0,
+      "total_kg": 128181.0,
+      "organik_anorganik_kg": 128181.0,
+      "sisa_makanan_kg": 0.0,
+      "lingkungan_kg": 0.0,
+      "aset_kg": 0.0,
+      "avg_kg_per_calendar_day": 4272.7,
+      "days_active": 21,
       "days_in_month": 30,
-      "avg_kg_per_active_day": null,
-      "category_breakdown_available": false,
-      "unpad_kg": 0,
-      "ipdn_kg": 0,
+      "avg_kg_per_active_day": 6103.86,
+      "category_breakdown_available": true,
+      "unpad_kg": 128181.0,
+      "ipdn_kg": 0.0,
       "ipdn_active_days": 0
     },
     {
       "month": "2026-12",
       "label": "Desember 2026",
-      "total_kg": null,
-      "organik_anorganik_kg": 0,
-      "sisa_makanan_kg": 0,
-      "lingkungan_kg": 0,
-      "aset_kg": 0,
-      "avg_kg_per_calendar_day": null,
-      "days_active": 0,
+      "total_kg": 17010.0,
+      "organik_anorganik_kg": 17010.0,
+      "sisa_makanan_kg": 0.0,
+      "lingkungan_kg": 0.0,
+      "aset_kg": 0.0,
+      "avg_kg_per_calendar_day": 548.71,
+      "days_active": 3,
       "days_in_month": 31,
-      "avg_kg_per_active_day": null,
-      "category_breakdown_available": false,
-      "unpad_kg": 0,
-      "ipdn_kg": 0,
+      "avg_kg_per_active_day": 5670.0,
+      "category_breakdown_available": true,
+      "unpad_kg": 17010.0,
+      "ipdn_kg": 0.0,
       "ipdn_active_days": 0
     }
   ],
@@ -1564,6 +1564,171 @@
       "quality_flag": null
     },
     {
+      "date": "2026-07-01",
+      "day_of_week": "Rabu",
+      "total_kg": 2499.0,
+      "unpad_kg": 2499.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 2499.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-07-02",
+      "day_of_week": "Kamis",
+      "total_kg": 2113.0,
+      "unpad_kg": 2113.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 2113.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-07-03",
+      "day_of_week": "Jumat",
+      "total_kg": 2199.0,
+      "unpad_kg": 2199.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 2199.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-07-06",
+      "day_of_week": "Senin",
+      "total_kg": 3914.0,
+      "unpad_kg": 3914.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 3914.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-07-07",
+      "day_of_week": "Selasa",
+      "total_kg": 3472.0,
+      "unpad_kg": 3472.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 3472.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-07-08",
+      "day_of_week": "Rabu",
+      "total_kg": 2794.0,
+      "unpad_kg": 2794.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 2794.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-07-09",
+      "day_of_week": "Kamis",
+      "total_kg": 2263.0,
+      "unpad_kg": 2263.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 2263.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-07-10",
+      "day_of_week": "Jumat",
+      "total_kg": 2328.0,
+      "unpad_kg": 2328.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 2328.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-07-13",
+      "day_of_week": "Senin",
+      "total_kg": 4266.0,
+      "unpad_kg": 4266.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4266.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-07-14",
+      "day_of_week": "Selasa",
+      "total_kg": 3697.0,
+      "unpad_kg": 3697.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 3697.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-07-15",
+      "day_of_week": "Rabu",
+      "total_kg": 2861.0,
+      "unpad_kg": 2861.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 2861.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
       "date": "2026-07-16",
       "day_of_week": "Kamis",
       "total_kg": 4250.0,
@@ -1648,6 +1813,21 @@
         "organik_anorganik": 4470.0,
         "sisa_makanan": 0.0,
         "lingkungan": 430.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-07-24",
+      "day_of_week": "Jumat",
+      "total_kg": 3252.0,
+      "unpad_kg": 3252.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 3252.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
         "aset": 0.0
       },
       "note": null,
@@ -1804,6 +1984,81 @@
       "quality_flag": null
     },
     {
+      "date": "2026-08-10",
+      "day_of_week": "Senin",
+      "total_kg": 6722.0,
+      "unpad_kg": 6722.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 6722.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-08-11",
+      "day_of_week": "Selasa",
+      "total_kg": 5873.0,
+      "unpad_kg": 5873.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 5873.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-08-12",
+      "day_of_week": "Rabu",
+      "total_kg": 4821.0,
+      "unpad_kg": 4821.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4821.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-08-13",
+      "day_of_week": "Kamis",
+      "total_kg": 4054.0,
+      "unpad_kg": 4054.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4054.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-08-14",
+      "day_of_week": "Jumat",
+      "total_kg": 3333.0,
+      "unpad_kg": 3333.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 3333.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
       "date": "2026-08-18",
       "day_of_week": "Selasa",
       "total_kg": 6000.0,
@@ -1886,6 +2141,21 @@
       "ipdn_kg": 0.0,
       "by_category_kg": {
         "organik_anorganik": 5130.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-08-27",
+      "day_of_week": "Kamis",
+      "total_kg": 4412.0,
+      "unpad_kg": 4412.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4412.0,
         "sisa_makanan": 0.0,
         "lingkungan": 0.0,
         "aset": 0.0
@@ -2224,6 +2494,216 @@
       "quality_flag": null
     },
     {
+      "date": "2026-09-29",
+      "day_of_week": "Selasa",
+      "total_kg": 7500.0,
+      "unpad_kg": 7500.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 7500.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-09-30",
+      "day_of_week": "Rabu",
+      "total_kg": 8130.0,
+      "unpad_kg": 8130.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 8130.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-01",
+      "day_of_week": "Kamis",
+      "total_kg": 5790.0,
+      "unpad_kg": 5790.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 5790.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-02",
+      "day_of_week": "Jumat",
+      "total_kg": 5900.0,
+      "unpad_kg": 5900.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 5900.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-05",
+      "day_of_week": "Senin",
+      "total_kg": 7140.0,
+      "unpad_kg": 7140.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 7140.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-06",
+      "day_of_week": "Selasa",
+      "total_kg": 8530.0,
+      "unpad_kg": 8530.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 8530.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-07",
+      "day_of_week": "Rabu",
+      "total_kg": 4890.0,
+      "unpad_kg": 4890.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4890.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-08",
+      "day_of_week": "Kamis",
+      "total_kg": 5617.0,
+      "unpad_kg": 5617.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 5617.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-09",
+      "day_of_week": "Jumat",
+      "total_kg": 5140.0,
+      "unpad_kg": 5140.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 5140.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-12",
+      "day_of_week": "Senin",
+      "total_kg": 10270.0,
+      "unpad_kg": 10270.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 10270.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-13",
+      "day_of_week": "Selasa",
+      "total_kg": 8270.0,
+      "unpad_kg": 8270.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 8270.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-14",
+      "day_of_week": "Rabu",
+      "total_kg": 5640.0,
+      "unpad_kg": 5640.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 5640.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-15",
+      "day_of_week": "Kamis",
+      "total_kg": 6790.0,
+      "unpad_kg": 6790.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 6790.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-16",
+      "day_of_week": "Jumat",
+      "total_kg": 4964.0,
+      "unpad_kg": 4964.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4964.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
       "date": "2026-10-19",
       "day_of_week": "Senin",
       "total_kg": 5580.0,
@@ -2246,6 +2726,486 @@
       "ipdn_kg": 0.0,
       "by_category_kg": {
         "organik_anorganik": 6630.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-21",
+      "day_of_week": "Rabu",
+      "total_kg": 5600.0,
+      "unpad_kg": 5600.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 5600.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-22",
+      "day_of_week": "Kamis",
+      "total_kg": 3200.0,
+      "unpad_kg": 3200.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 3200.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-23",
+      "day_of_week": "Jumat",
+      "total_kg": 4596.0,
+      "unpad_kg": 4596.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4596.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-26",
+      "day_of_week": "Senin",
+      "total_kg": 10400.0,
+      "unpad_kg": 10400.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 10400.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-27",
+      "day_of_week": "Selasa",
+      "total_kg": 9620.0,
+      "unpad_kg": 9620.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 9620.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-28",
+      "day_of_week": "Rabu",
+      "total_kg": 6590.0,
+      "unpad_kg": 6590.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 6590.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-29",
+      "day_of_week": "Kamis",
+      "total_kg": 5890.0,
+      "unpad_kg": 5890.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4730.0,
+        "sisa_makanan": 1160.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-10-30",
+      "day_of_week": "Jumat",
+      "total_kg": 4273.0,
+      "unpad_kg": 4273.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4273.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-02",
+      "day_of_week": "Senin",
+      "total_kg": 10197.0,
+      "unpad_kg": 10197.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 10197.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-03",
+      "day_of_week": "Selasa",
+      "total_kg": 8820.0,
+      "unpad_kg": 8820.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 8820.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-04",
+      "day_of_week": "Rabu",
+      "total_kg": 6113.0,
+      "unpad_kg": 6113.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 6113.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-05",
+      "day_of_week": "Kamis",
+      "total_kg": 5490.0,
+      "unpad_kg": 5490.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 5490.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-06",
+      "day_of_week": "Jumat",
+      "total_kg": 6580.0,
+      "unpad_kg": 6580.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 6580.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-09",
+      "day_of_week": "Senin",
+      "total_kg": 6840.0,
+      "unpad_kg": 6840.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 6840.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-10",
+      "day_of_week": "Selasa",
+      "total_kg": 3330.0,
+      "unpad_kg": 3330.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 3330.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-11",
+      "day_of_week": "Rabu",
+      "total_kg": 6150.0,
+      "unpad_kg": 6150.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 6150.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-12",
+      "day_of_week": "Kamis",
+      "total_kg": 4587.0,
+      "unpad_kg": 4587.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4587.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-13",
+      "day_of_week": "Jumat",
+      "total_kg": 4073.0,
+      "unpad_kg": 4073.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4073.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-16",
+      "day_of_week": "Senin",
+      "total_kg": 8566.0,
+      "unpad_kg": 8566.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 8566.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-17",
+      "day_of_week": "Selasa",
+      "total_kg": 7725.0,
+      "unpad_kg": 7725.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 7725.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-18",
+      "day_of_week": "Rabu",
+      "total_kg": 6026.0,
+      "unpad_kg": 6026.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 6026.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-19",
+      "day_of_week": "Kamis",
+      "total_kg": 5479.0,
+      "unpad_kg": 5479.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 5479.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-20",
+      "day_of_week": "Jumat",
+      "total_kg": 4545.0,
+      "unpad_kg": 4545.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4545.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-23",
+      "day_of_week": "Senin",
+      "total_kg": 6766.0,
+      "unpad_kg": 6766.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 6766.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-24",
+      "day_of_week": "Selasa",
+      "total_kg": 6050.0,
+      "unpad_kg": 6050.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 6050.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-25",
+      "day_of_week": "Rabu",
+      "total_kg": 4780.0,
+      "unpad_kg": 4780.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4780.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-26",
+      "day_of_week": "Kamis",
+      "total_kg": 4721.0,
+      "unpad_kg": 4721.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4721.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-27",
+      "day_of_week": "Jumat",
+      "total_kg": 4399.0,
+      "unpad_kg": 4399.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4399.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-11-30",
+      "day_of_week": "Senin",
+      "total_kg": 6944.0,
+      "unpad_kg": 6944.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 6944.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-12-02",
+      "day_of_week": "Rabu",
+      "total_kg": 3820.0,
+      "unpad_kg": 3820.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 3820.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-12-03",
+      "day_of_week": "Kamis",
+      "total_kg": 4770.0,
+      "unpad_kg": 4770.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 4770.0,
+        "sisa_makanan": 0.0,
+        "lingkungan": 0.0,
+        "aset": 0.0
+      },
+      "note": null,
+      "quality_flag": null
+    },
+    {
+      "date": "2026-12-07",
+      "day_of_week": "Senin",
+      "total_kg": 8420.0,
+      "unpad_kg": 8420.0,
+      "ipdn_kg": 0.0,
+      "by_category_kg": {
+        "organik_anorganik": 8420.0,
         "sisa_makanan": 0.0,
         "lingkungan": 0.0,
         "aset": 0.0

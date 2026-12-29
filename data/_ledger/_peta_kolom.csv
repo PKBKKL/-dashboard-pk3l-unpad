@@ -15,3 +15,4 @@ prioritas,pola,cocok,kategori,berlaku_sejak,berlaku_sampai,catatan
 92,Tanggal,exact,__ABAIKAN__,,,Kolom identitas
 93,Warna,exact,__ABAIKAN__,,,Kolom bantu
 94,Kosong,exact,__ABAIKAN__,,,Kolom bantu
+12,Sampah SOD,substring,sisa_makanan,,,Keputusan pemilik 29 Desember 2026: label sheet Oktober 2026 untuk kolom Cator (SOD) = limbah sisa makanan
