@@ -7,12 +7,16 @@
   ],
   "period": {
     "start": "2024-09-01",
-    "end": "2026-10-20"
+    "end": "2026-12-16"
   },
   "data_quality_flags": [
     {
       "severity": "warning",
-      "message": "Logbook TPS — Tanggal disimpan sebagai teks, bukan tipe tanggal Excel: keluar baris 7: '30/06/2025'; keluar baris 177: '1496.7'"
+      "message": "Logbook TPS — Tanggal disimpan sebagai teks, bukan tipe tanggal Excel: keluar baris 7: '30/06/2025'"
+    },
+    {
+      "severity": "warning",
+      "message": "Logbook TPS — Pengiriman 2026-07-23: 6 baris limbah masuk bertanggal SETELAH tanggal keluar (2026-07-26). Mustahil terangkut; kemungkinan salah ketik bulan di sumber."
     },
     {
       "severity": "warning",
@@ -92,7 +96,7 @@
     },
     {
       "severity": "info",
-      "message": "436 kode diselaraskan ke notasi Lampiran IX (sufiks huruf kecil, mis. 'A106D' ditulis 'A106d'). Penyelarasan ini murni penulisan: tanpa itu satu kode yang sama terpecah dua di agregasi per kode."
+      "message": "456 kode diselaraskan ke notasi Lampiran IX (sufiks huruf kecil, mis. 'A106D' ditulis 'A106d'). Penyelarasan ini murni penulisan: tanpa itu satu kode yang sama terpecah dua di agregasi per kode."
     },
     {
       "severity": "warning",
@@ -104,12 +108,12 @@
     }
   ],
   "summary": {
-    "total_entries": 512,
-    "total_volume_liter": 15043.69,
-    "total_mass_kg": 6933.36,
-    "unique_lembaga": 9,
+    "total_entries": 566,
+    "total_volume_liter": 15631.69,
+    "total_mass_kg": 7424.31,
+    "unique_lembaga": 11,
     "unique_kode_limbah": 21,
-    "months_with_data": 17
+    "months_with_data": 19
   },
   "monthly_totals": [
     {
@@ -366,12 +370,12 @@
     {
       "month": "2026-09",
       "label": "September 2026",
-      "entries": 16,
-      "volume_liter": 659,
+      "entries": 17,
+      "volume_liter": 899,
       "mass_kg": 70,
       "by_kategori": {
         "cair": {
-          "volume_liter": 659,
+          "volume_liter": 899,
           "mass_kg": 0
         },
         "padat": {
@@ -383,17 +387,47 @@
     {
       "month": "2026-10",
       "label": "Oktober 2026",
-      "entries": 16,
-      "volume_liter": 762.3,
-      "mass_kg": 5.4,
+      "entries": 28,
+      "volume_liter": 937.3,
+      "mass_kg": 229.4,
       "by_kategori": {
         "cair": {
-          "volume_liter": 762.3,
+          "volume_liter": 937.3,
+          "mass_kg": 170
+        },
+        "padat": {
+          "volume_liter": 0,
+          "mass_kg": 59.4
+        }
+      }
+    },
+    {
+      "month": "2026-11",
+      "label": "November 2026",
+      "entries": 39,
+      "volume_liter": 173,
+      "mass_kg": 254.95,
+      "by_kategori": {
+        "cair": {
+          "volume_liter": 173,
           "mass_kg": 0
         },
         "padat": {
           "volume_liter": 0,
-          "mass_kg": 5.4
+          "mass_kg": 254.95
+        }
+      }
+    },
+    {
+      "month": "2026-12",
+      "label": "Desember 2026",
+      "entries": 2,
+      "volume_liter": 0,
+      "mass_kg": 12,
+      "by_kategori": {
+        "padat": {
+          "volume_liter": 0,
+          "mass_kg": 12
         }
       }
     }
@@ -401,15 +435,15 @@
   "by_lembaga": [
     {
       "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
-      "entries": 104,
-      "volume_liter": 3949,
-      "mass_kg": 5236.1
+      "entries": 143,
+      "volume_liter": 4122,
+      "mass_kg": 5491.05
     },
     {
       "lembaga": "Fakultas Farmasi",
-      "entries": 149,
-      "volume_liter": 8165.2,
-      "mass_kg": 561.4
+      "entries": 161,
+      "volume_liter": 8340.2,
+      "mass_kg": 785.4
     },
     {
       "lembaga": "Fakultas Teknik Industri Pertanian",
@@ -442,6 +476,12 @@
       "mass_kg": 5.4
     },
     {
+      "lembaga": "Fakultas Kedokteran (Eyckman)",
+      "entries": 1,
+      "volume_liter": 240,
+      "mass_kg": 0
+    },
+    {
       "lembaga": "Fakultas Perikanan dan Ilmu Kelautan",
       "entries": 4,
       "volume_liter": 200,
@@ -452,13 +492,19 @@
       "entries": 5,
       "volume_liter": 171,
       "mass_kg": 0
+    },
+    {
+      "lembaga": "Eyckman",
+      "entries": 2,
+      "volume_liter": 0,
+      "mass_kg": 12
     }
   ],
   "by_kode_limbah": [
     {
       "kode": "A106d",
-      "entries": 212,
-      "volume_liter": 8150.1,
+      "entries": 214,
+      "volume_liter": 8230.1,
       "mass_kg": 4320.87,
       "kategori": [
         "Cair",
@@ -467,8 +513,8 @@
     },
     {
       "kode": "A109d",
-      "entries": 35,
-      "volume_liter": 2854.8,
+      "entries": 36,
+      "volume_liter": 2954.8,
       "mass_kg": 71.09,
       "kategori": [
         "Cair",
@@ -477,9 +523,29 @@
     },
     {
       "kode": "B104d",
-      "entries": 69,
+      "entries": 71,
       "volume_liter": 61,
-      "mass_kg": 1016.25,
+      "mass_kg": 1030.25,
+      "kategori": [
+        "Cair",
+        "Padat"
+      ]
+    },
+    {
+      "kode": "A337-1",
+      "entries": 50,
+      "volume_liter": 451,
+      "mass_kg": 420.4,
+      "kategori": [
+        "Cair",
+        "Padat"
+      ]
+    },
+    {
+      "kode": "A108c",
+      "entries": 29,
+      "volume_liter": 738.61,
+      "mass_kg": 94.7,
       "kategori": [
         "Cair",
         "Padat"
@@ -496,30 +562,10 @@
       ]
     },
     {
-      "kode": "A108c",
-      "entries": 28,
-      "volume_liter": 721.61,
-      "mass_kg": 94.7,
-      "kategori": [
-        "Cair",
-        "Padat"
-      ]
-    },
-    {
       "kode": "A103c",
-      "entries": 21,
-      "volume_liter": 685.93,
+      "entries": 22,
+      "volume_liter": 707.93,
       "mass_kg": 12,
-      "kategori": [
-        "Cair",
-        "Padat"
-      ]
-    },
-    {
-      "kode": "A337-1",
-      "entries": 48,
-      "volume_liter": 211,
-      "mass_kg": 410.4,
       "kategori": [
         "Cair",
         "Padat"
@@ -535,21 +581,31 @@
       ]
     },
     {
+      "kode": "A108d",
+      "entries": 19,
+      "volume_liter": 374,
+      "mass_kg": 173,
+      "kategori": [
+        "Cair",
+        "Padat"
+      ]
+    },
+    {
+      "kode": "A338-1",
+      "entries": 41,
+      "volume_liter": 0,
+      "mass_kg": 523.59,
+      "kategori": [
+        "Cair",
+        "Padat"
+      ]
+    },
+    {
       "kode": "B107d",
       "entries": 3,
       "volume_liter": 0,
       "mass_kg": 505,
       "kategori": [
-        "Padat"
-      ]
-    },
-    {
-      "kode": "A108d",
-      "entries": 12,
-      "volume_liter": 320,
-      "mass_kg": 58,
-      "kategori": [
-        "Cair",
         "Padat"
       ]
     },
@@ -564,10 +620,10 @@
       ]
     },
     {
-      "kode": "A338-1",
+      "kode": "A101d",
       "entries": 9,
-      "volume_liter": 0,
-      "mass_kg": 342.63,
+      "volume_liter": 75,
+      "mass_kg": 192,
       "kategori": [
         "Cair",
         "Padat"
@@ -607,16 +663,6 @@
       "entries": 4,
       "volume_liter": 30,
       "mass_kg": 25,
-      "kategori": [
-        "Cair",
-        "Padat"
-      ]
-    },
-    {
-      "kode": "A101d",
-      "entries": 3,
-      "volume_liter": 0,
-      "mass_kg": 21,
       "kategori": [
         "Cair",
         "Padat"
@@ -7619,6 +7665,20 @@
       "kode_status": "tercatat"
     },
     {
+      "month": "2026-09",
+      "date": "2026-09-29",
+      "lembaga": "Fakultas Kedokteran (Eyckman)",
+      "limbah": "1. Genmol : tips, darah edta, agarose, gloves, tabung-tabung\n2. Kultur Sito: tip.  mikropipet, tube plastik, flask plastik, plate/dish plastik, tisu, glove nitrile\n3. Imuno: tip, 96/24 well plate, tabung darah vacutainer, sarung tangan, tisu, masker\n4. Parasit : mikrotube, tube 50 ml, tube 15 ml, tips, gloves, pipet serologis, agarose, masker, pipet 3 ml\n5. ⁠Mikro : tips, tabung plastik, petri plastik, sampel klinis, kultur mikroba yg sudah didestruksi, plate kultur, gloves, masker, tisu.",
+      "volume": 240,
+      "satuan": "Liter",
+      "kode_limbah": "A337-1",
+      "kategori": "Cair",
+      "volume_liter": 240,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
       "month": "2026-10",
       "date": "2026-10-12",
       "lembaga": "PUI-PT Nano Powder Fungsional (FiNder U-CoE) Universitas Padjadjaran",
@@ -7827,19 +7887,761 @@
       "mass_kg": 0.0,
       "kode_sumber": "excel",
       "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Asam-asam anorganik dan organik",
+      "volume": 22,
+      "satuan": "Liter",
+      "kode_limbah": "A103c",
+      "kategori": "Cair",
+      "volume_liter": 22,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Cairan basa(NaOH,KOH,Ammonia) dalam air",
+      "volume": 17,
+      "satuan": "Liter",
+      "kode_limbah": "A108c",
+      "kategori": "Cair",
+      "volume_liter": 17,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Komplek Logam-Ligan organik",
+      "volume": 15,
+      "satuan": "Liter",
+      "kode_limbah": "A106d",
+      "kategori": "Cair",
+      "volume_liter": 15,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Alat-alat gelas lab yang pecah",
+      "volume": 80,
+      "satuan": "Kg",
+      "kode_limbah": "A108d",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 80,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Limbah-limbah padatan yang sudah expired di Lab Kimia Fisik",
+      "volume": 48,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 48,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Campuran air,pelarut organik non halogen (Etanol,metanol,heksan dll)",
+      "volume": 65,
+      "satuan": "Liter",
+      "kode_limbah": "A106d",
+      "kategori": "Cair",
+      "volume_liter": 65,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Campuran air dan pelarut organik halogen",
+      "volume": 40,
+      "satuan": "Liter",
+      "kode_limbah": "A108d",
+      "kategori": "Cair",
+      "volume_liter": 40,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Campuran air yang mengandung logam berat: Cu, As, Pb dll",
+      "volume": 5,
+      "satuan": "Liter",
+      "kode_limbah": "A108d",
+      "kategori": "Cair",
+      "volume_liter": 5,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Campuran sampel minyak-air-sampel",
+      "volume": 7,
+      "satuan": "Liter",
+      "kode_limbah": "A108d",
+      "kategori": "Cair",
+      "volume_liter": 7,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Sampel-sampel minyak kadaluarsa campuran",
+      "volume": 10,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 10,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Campuran air-metilen biru",
+      "volume": 2,
+      "satuan": "Liter",
+      "kode_limbah": "A108d",
+      "kategori": "Cair",
+      "volume_liter": 2,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "K2SO4 Kadaluarsa",
+      "volume": 1,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 1,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Silikagel kadaluarsa",
+      "volume": 3,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 3,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Ammonium sulfat (rusak)-kadaluarsa",
+      "volume": 5,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 5,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Barium nitricium (rusak)",
+      "volume": 0.5,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0.5,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Phosporic acid (mencair)",
+      "volume": 0.5,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0.5,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Padatan tanpa identitas (rusak)",
+      "volume": 2,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 2,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "β-napthaleneacetic acid (rusak)",
+      "volume": 0,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "α-naphtaleneacetamid (rusak)",
+      "volume": 0,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Gibberelic acid (rusak)",
+      "volume": 0,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Fructose (rusak)",
+      "volume": 0,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Colchinie (rusak)",
+      "volume": 0,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "2,4-dichloro-phenoxyaceticacid (rusak)",
+      "volume": 0,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "malleic acid hydrazin (rusak)",
+      "volume": 0,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Phenoyaceticacid (rusak)",
+      "volume": 0,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Glucose (rusak)",
+      "volume": 0,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "p-chlorophenoxyaceticacid (rusak)",
+      "volume": 0,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "hydrochinon (rusak)",
+      "volume": 0.25,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0.25,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Sodium karbonat teknis (rusak)",
+      "volume": 5,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 5,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Tanpa keterangan (tanpa identitas)",
+      "volume": 1,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 1,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Laktosa (rusak)",
+      "volume": 1,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 1,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "setil alkohol (rusak)",
+      "volume": 0.1,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0.1,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Potassium iodida (mencair)",
+      "volume": 0.2,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0.2,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "aluminium chloride anhidrat (mencair)",
+      "volume": 0.1,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0.1,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Kalium permanganat teknis (rusak)",
+      "volume": 0.3,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 0.3,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "bahan teknis soda api",
+      "volume": 25,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 25,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "bahan teknis asam oksalat",
+      "volume": 25,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 25,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "Limbah bahan padat tidak bernama",
+      "volume": 35,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 35,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-11",
+      "date": "2026-11-04",
+      "lembaga": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+      "limbah": "botol-botol bekas pelarut dna asam anorganik",
+      "volume": 12,
+      "satuan": "Kg",
+      "kode_limbah": "B104d",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 12,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Campuran pelarut organik",
+      "volume": 70,
+      "satuan": "Liter",
+      "kode_limbah": "A101d",
+      "kategori": "Cair",
+      "volume_liter": 70,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Sampel padat",
+      "volume": 11,
+      "satuan": "Kg",
+      "kode_limbah": "A101d",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 11,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Campuran pelarut asam",
+      "volume": 100,
+      "satuan": "Liter",
+      "kode_limbah": "A109d",
+      "kategori": "Cair",
+      "volume_liter": 100,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Pelarut organik",
+      "volume": 5,
+      "satuan": "Liter",
+      "kode_limbah": "A101d",
+      "kategori": "Cair",
+      "volume_liter": 5,
+      "mass_kg": 0.0,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Alat gelas pecah",
+      "volume": 3,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 3,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Campuran pelarut",
+      "volume": 40,
+      "satuan": "Kg",
+      "kode_limbah": "A101d",
+      "kategori": "Cair",
+      "volume_liter": 0.0,
+      "mass_kg": 40,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Bahan kimia",
+      "volume": 5,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 5,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Campuran pelarut",
+      "volume": 60,
+      "satuan": "Kg",
+      "kode_limbah": "A101d",
+      "kategori": "Cair",
+      "volume_liter": 0.0,
+      "mass_kg": 60,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Bahan kimia",
+      "volume": 10,
+      "satuan": "Kg",
+      "kode_limbah": "A338-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 10,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Campuran pelarut",
+      "volume": 60,
+      "satuan": "Kg",
+      "kode_limbah": "A101d",
+      "kategori": "Cair",
+      "volume_liter": 0.0,
+      "mass_kg": 60,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Bahan kimia",
+      "volume": 25,
+      "satuan": "Kg",
+      "kode_limbah": "A108d",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 25,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-10",
+      "date": "2026-10-28",
+      "lembaga": "Fakultas Farmasi",
+      "limbah": "Campuran pelarut",
+      "volume": 10,
+      "satuan": "Kg",
+      "kode_limbah": "A108d",
+      "kategori": "Cair",
+      "volume_liter": 0.0,
+      "mass_kg": 10,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-12",
+      "date": "2026-12-16",
+      "lembaga": "Eyckman",
+      "limbah": "Limbah infeksius: gloves, falcon tube, tips, vacutainer tube, plate, serological pipette",
+      "volume": 10,
+      "satuan": "Kg",
+      "kode_limbah": "A337-1",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 10,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
+    },
+    {
+      "month": "2026-12",
+      "date": "2026-12-16",
+      "lembaga": "Eyckman",
+      "limbah": "Limbah bekas botol kaca",
+      "volume": 2,
+      "satuan": "Kg",
+      "kode_limbah": "B104d",
+      "kategori": "Padat",
+      "volume_liter": 0.0,
+      "mass_kg": 2,
+      "kode_sumber": "excel",
+      "kode_status": "tercatat"
     }
   ],
   "tps_logbook": {
     "summary": {
-      "entri_masuk": 148,
-      "entri_keluar": 28,
-      "pengiriman": 2,
-      "total_masuk_kg": 21669.263,
-      "total_keluar_kg": 13005.863,
-      "sisa_di_tps_kg": 8663.4,
+      "entri_masuk": 160,
+      "entri_keluar": 46,
+      "pengiriman": 4,
+      "total_masuk_kg": 22508.214,
+      "total_keluar_kg": 22496.214,
+      "sisa_di_tps_kg": 12,
       "periode_masuk": {
         "start": "2024-09-17",
-        "end": "2026-10-20"
+        "end": "2026-12-16"
       }
     },
     "pengiriman": [
@@ -7870,62 +8672,48 @@
         "total_keluar_kg": 7050.353,
         "selisih_kg": 0,
         "selisih_per_kode": []
+      },
+      {
+        "tanggal_keluar": "2026-07-23",
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null,
+        "periode_masuk": {
+          "start": "2026-04-07",
+          "end": "2026-07-26"
+        },
+        "entri_masuk": 24,
+        "total_masuk_kg": 7166.7,
+        "total_keluar_kg": 7166.7,
+        "selisih_kg": 0,
+        "selisih_per_kode": []
+      },
+      {
+        "tanggal_keluar": "2026-11-30",
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null,
+        "periode_masuk": {
+          "start": "2026-09-17",
+          "end": "2026-11-04"
+        },
+        "entri_masuk": 23,
+        "total_masuk_kg": 2323.651,
+        "total_keluar_kg": 2323.651,
+        "selisih_kg": 0,
+        "selisih_per_kode": []
       }
     ],
     "sisa_per_kode": [
       {
-        "kode_limbah": "A102d",
-        "masuk_kg": 2,
-        "keluar_kg": 0,
-        "sisa_kg": 2
-      },
-      {
-        "kode_limbah": "A106d",
-        "masuk_kg": 12601.774,
-        "keluar_kg": 7351.374,
-        "sisa_kg": 5250.4
-      },
-      {
-        "kode_limbah": "A108c",
-        "masuk_kg": 831.203,
-        "keluar_kg": 564.203,
-        "sisa_kg": 267
-      },
-      {
-        "kode_limbah": "A109d",
-        "masuk_kg": 2729.195,
-        "keluar_kg": 206.595,
-        "sisa_kg": 2522.6
-      },
-      {
-        "kode_limbah": "A336-2",
-        "masuk_kg": 60,
-        "keluar_kg": 0,
-        "sisa_kg": 60
-      },
-      {
         "kode_limbah": "A337-1",
-        "masuk_kg": 605.4,
-        "keluar_kg": 500.4,
-        "sisa_kg": 105
-      },
-      {
-        "kode_limbah": "A338-1",
-        "masuk_kg": 342.635,
-        "keluar_kg": 47.635,
-        "sisa_kg": 295
+        "masuk_kg": 615.4,
+        "keluar_kg": 605.4,
+        "sisa_kg": 10
       },
       {
         "kode_limbah": "B104d",
-        "masuk_kg": 1066.753,
-        "keluar_kg": 905.753,
-        "sisa_kg": 161
-      },
-      {
-        "kode_limbah": "B105d",
-        "masuk_kg": 824.2,
-        "keluar_kg": 823.8,
-        "sisa_kg": 0.4
+        "masuk_kg": 1080.753,
+        "keluar_kg": 1078.753,
+        "sisa_kg": 2
       }
     ],
     "masuk": [
@@ -8964,6 +9752,90 @@
         "sumber": "Fakultas Ilmu Perikanan dan Ilmu Kelautan",
         "mass_kg": 6,
         "maksimal_penyimpanan": "2027-01-18"
+      },
+      {
+        "tanggal": "2026-10-28",
+        "kode_limbah": "A101d",
+        "sumber": "Fakultas Farmasi",
+        "mass_kg": 246,
+        "maksimal_penyimpanan": "2027-01-26"
+      },
+      {
+        "tanggal": "2026-10-28",
+        "kode_limbah": "A109d",
+        "sumber": "Fakultas Farmasi",
+        "mass_kg": 100,
+        "maksimal_penyimpanan": "2027-01-26"
+      },
+      {
+        "tanggal": "2026-10-28",
+        "kode_limbah": "A338-1",
+        "sumber": "Fakultas Farmasi",
+        "mass_kg": 18,
+        "maksimal_penyimpanan": "2027-01-26"
+      },
+      {
+        "tanggal": "2026-10-28",
+        "kode_limbah": "A108d",
+        "sumber": "Fakultas Farmasi",
+        "mass_kg": 35,
+        "maksimal_penyimpanan": "2027-01-26"
+      },
+      {
+        "tanggal": "2026-11-04",
+        "kode_limbah": "A103c",
+        "sumber": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+        "mass_kg": 22,
+        "maksimal_penyimpanan": "2027-02-02"
+      },
+      {
+        "tanggal": "2026-11-04",
+        "kode_limbah": "A108c",
+        "sumber": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+        "mass_kg": 17,
+        "maksimal_penyimpanan": "2027-02-02"
+      },
+      {
+        "tanggal": "2026-11-04",
+        "kode_limbah": "A106d",
+        "sumber": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+        "mass_kg": 80,
+        "maksimal_penyimpanan": "2027-02-02"
+      },
+      {
+        "tanggal": "2026-11-04",
+        "kode_limbah": "A108d",
+        "sumber": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+        "mass_kg": 134,
+        "maksimal_penyimpanan": "2027-02-02"
+      },
+      {
+        "tanggal": "2026-11-04",
+        "kode_limbah": "A338-1",
+        "sumber": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+        "mass_kg": 162.951,
+        "maksimal_penyimpanan": "2027-02-02"
+      },
+      {
+        "tanggal": "2026-11-04",
+        "kode_limbah": "B104d",
+        "sumber": "Fakultas Matematika dan Ilmu Pengetahuan Alam",
+        "mass_kg": 12,
+        "maksimal_penyimpanan": "2027-02-02"
+      },
+      {
+        "tanggal": "2026-12-16",
+        "kode_limbah": "A337-1",
+        "sumber": "Eyckman",
+        "mass_kg": 10,
+        "maksimal_penyimpanan": "2027-03-16"
+      },
+      {
+        "tanggal": "2026-12-16",
+        "kode_limbah": "B104d",
+        "sumber": "Eyckman",
+        "mass_kg": 2,
+        "maksimal_penyimpanan": "2027-03-16"
       }
     ],
     "keluar": [
@@ -9160,6 +10032,132 @@
         "tanggal": "2026-03-02",
         "kode_limbah": "B337-1",
         "mass_kg": 60,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-07-23",
+        "kode_limbah": "A102d",
+        "mass_kg": 2,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-07-23",
+        "kode_limbah": "A106d",
+        "mass_kg": 4373.4,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-07-23",
+        "kode_limbah": "A108c",
+        "mass_kg": 150,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-07-23",
+        "kode_limbah": "A109d",
+        "mass_kg": 2115.3,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-07-23",
+        "kode_limbah": "A337-1",
+        "mass_kg": 90,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-07-23",
+        "kode_limbah": "A338-1",
+        "mass_kg": 295,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-07-23",
+        "kode_limbah": "B104d",
+        "mass_kg": 141,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-11-30",
+        "kode_limbah": "A101d",
+        "mass_kg": 246,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-11-30",
+        "kode_limbah": "A103c",
+        "mass_kg": 22,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-11-30",
+        "kode_limbah": "A106d",
+        "mass_kg": 957,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-11-30",
+        "kode_limbah": "A108c",
+        "mass_kg": 134,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-11-30",
+        "kode_limbah": "A108d",
+        "mass_kg": 169,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-11-30",
+        "kode_limbah": "A109d",
+        "mass_kg": 507.3,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-11-30",
+        "kode_limbah": "A336-2",
+        "mass_kg": 60,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-11-30",
+        "kode_limbah": "A337-1",
+        "mass_kg": 15,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-11-30",
+        "kode_limbah": "A338-1",
+        "mass_kg": 180.951,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-11-30",
+        "kode_limbah": "B104d",
+        "mass_kg": 32,
+        "tujuan": "PT DAME ALAM SEJAHTERA",
+        "bukti_dokumen": null
+      },
+      {
+        "tanggal": "2026-11-30",
+        "kode_limbah": "B105d",
+        "mass_kg": 0.4,
         "tujuan": "PT DAME ALAM SEJAHTERA",
         "bukti_dokumen": null
       }

@@ -122,14 +122,14 @@
     },
     "b3_waste": {
       "counts": {
-        "entries": 512,
-        "tps_entri_masuk": 148,
-        "tps_entri_keluar": 28,
-        "tps_pengiriman": 2
+        "entries": 566,
+        "tps_entri_masuk": 160,
+        "tps_entri_keluar": 46,
+        "tps_pengiriman": 4
       },
       "totals": {
-        "volume_liter": 15043.69,
-        "tps_keluar_kg": 13005.863
+        "volume_liter": 15631.69,
+        "tps_keluar_kg": 22496.214
       },
       "keys": {
         "months": [
@@ -149,7 +149,9 @@
           "2026-06",
           "2026-07",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11",
+          "2026-12"
         ]
       }
     },
